@@ -25,13 +25,9 @@ Group research project on CNN-based intrusion detection for rare attack classes 
 Full-stack management system for the To'a Fatalona fitness program — weigh-ins, distance and attendance tracking, an automated weekly scoring engine, role-based access, audit logging, and PDF/Excel export.
 > `Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Prisma`
 
-### [ring-election-grpc](https://github.com/JonLiki/ring-election-grpc)
-Ring-based leader election over gRPC, covering consensus and node failure handling in distributed systems.
-> `Java` · `gRPC` · `Distributed Systems`
-
-### [election-rmi-with-register](https://github.com/JonLiki/election-rmi-with-register)
-Distributed leader election using Java RMI, paired with a [registry-free variant](https://github.com/JonLiki/election-rmi-without-register) that contrasts two service-discovery approaches.
-> `Java` · `RMI` · `Distributed Systems`
+### Distributed Leader Election (gRPC & Java RMI)
+Leader election built three ways: a [ring algorithm over gRPC](https://github.com/JonLiki/ring-election-grpc) covering consensus and node failure handling, and Java RMI versions [with](https://github.com/JonLiki/election-rmi-with-register) and [without](https://github.com/JonLiki/election-rmi-without-register) a registry that contrast two service-discovery approaches.
+> `Java` · `gRPC` · `RMI` · `Distributed Systems`
 
 ## Technical Focus
 
