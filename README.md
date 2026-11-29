@@ -21,7 +21,7 @@ Beyond operations, I work on distributed systems and machine learning for networ
 Group research project on CNN-based intrusion detection for rare attack classes in NSL-KDD. Introduces MAEFS, a minority-aware feature selection method that improved minority-class recall.
 > `Python` · `TensorFlow` · `Scikit-learn` · `Cybersecurity`
 
-### [TF-Admin-Dashboard](https://github.com/JonLiki/TF-Admin-Dashboard)
+### TF-Admin-Dashboard <sub>(private repo)</sub>
 Full-stack management system for the To'a Fatalona fitness program — weigh-ins, distance and attendance tracking, an automated weekly scoring engine, role-based access, audit logging, and PDF/Excel export.
 > `Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Prisma`
 
